@@ -1,5 +1,11 @@
 # SaeOS
 
+> [!IMPORTANT]
+> This repository preserves the original SaeOS monorepo. Development continues
+> across multiple repositories. Start with [sae-os/distribution](https://github.com/sae-os/distribution)
+> to get the current sources, build SaeOS, or contribute.
+> The instructions below apply only to this archived version.
+
 SaeOS is a small, experimental x86_64 operating system written in Rust. It boots
 on BIOS and UEFI and runs in QEMU. The project explores the whole stack, from
 boot and memory management to scheduling, userspace, and filesystems.
